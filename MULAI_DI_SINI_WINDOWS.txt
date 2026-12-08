@@ -1,0 +1,36 @@
+KITABMD TURBO v3.1 - CARA PAKAI DI LAPTOP WINDOWS
+
+UPDATE DARI V3 (AMAN UNTUK DATA LAMA):
+1. Tutup run.bat lama dengan Ctrl+C.
+2. Simpan cadangan folder data/ dan file .env dari folder KitabMD lama.
+3. Ekstrak ZIP v3.1 lalu salin isi foldernya menimpa kode v3.
+   JANGAN hapus data/ atau .env lama. Folder tersebut tidak ada di ZIP baru.
+4. Jalankan run.bat. Jika browser menampilkan versi lama, tekan Ctrl+Shift+R.
+
+INSTALL BARU:
+1. Instal Python 3.12+ dan Tesseract OCR Windows 64-bit.
+2. Ekstrak semua file ZIP ke C:\KitabMD.
+3. Klik CEK_OCR_WINDOWS.bat untuk memeriksa data bahasa Arab.
+4. Klik run.bat, buka http://127.0.0.1:8000.
+
+NOTIFIKASI GMAIL:
+5. Klik ATUR_EMAIL_WINDOWS.bat di folder aplikasi.
+   Isi alamat tujuan (Gmail pribadi), Gmail pengirim, dan App Password Google 16 karakter.
+   Jangan memakai password Gmail biasa; jangan unggah .env ke GitHub.
+6. Restart run.bat, tekan tombol "Uji Gmail & laptop".
+   Cek email masuk dan folder spam. Jika gagal, baca diagnosis pada aplikasi.
+
+IZIN FOLDER PDF DI LAPTOP:
+7. Klik ATUR_FOLDER_WINDOWS.bat, pilih satu folder PDF, jawab Y agar
+   PDF baru diproses otomatis selama server/laptop hidup.
+8. Restart run.bat. Panel folder tersambung akan muncul.
+   Kamu juga bisa menggunakan tombol "Pilih folder PDF di laptop" dalam browser.
+
+TOMBOL BARU PADA SETIAP KITAB:
+- X Hapus: hanya menghapus kitab itu dari antrean; kitab lain tetap.
+- Ulangi / Proses ulang: pakai PDF salinan yang sudah ada, tanpa upload ulang.
+- Kirim ulang email: mengirim laporan antrean tanpa menjalankan OCR lagi.
+
+PENTING: Tidak ada kendali jarak jauh atas seluruh laptop. Folder yang dibaca hanya
+folder yang kamu izinkan. Render/GitHub tidak dapat mengambil isi drive laptop.
+Informasi lebih lengkap ada dalam README.md.

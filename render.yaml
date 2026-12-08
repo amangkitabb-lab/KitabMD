@@ -1,0 +1,40 @@
+# Render Blueprint: personal/private persistent deployment (PAID).
+# The persistent disk prevents losing multi-hour batches on restart.
+services:
+  - type: web
+    name: kitabmd-private
+    runtime: docker
+    plan: starter
+    region: singapore
+    healthCheckPath: /api/health
+    disk:
+      name: kitabmd-jobs
+      mountPath: /var/data
+      sizeGB: 5
+    envVars:
+      - key: DATA_DIR
+        value: /var/data/kitabmd
+      - key: REQUIRE_AUTH
+        value: "1"
+      - key: APP_PASSWORD
+        sync: false
+      - key: OCR_WORKERS
+        value: "2"
+      - key: BATCH_CHUNK_PAGES
+        value: "6"
+      - key: MAX_UPLOAD_MB
+        value: "40"
+      - key: MAX_BATCH_MB
+        value: "300"
+      - key: MAX_FILE_PAGES
+        value: "500"
+      - key: MAX_BATCH_FILES
+        value: "30"
+      - key: BATCH_WAVE_SIZE
+        value: "10"
+      - key: JOB_RETENTION_HOURS
+        value: "72"
+      # Keep LOCAL_FOLDER_ENABLED=0 on cloud: remote cannot read a laptop folder.
+      # For email on cloud, prefer EMAIL_PROVIDER=resend with verified
+      # RESEND_API_KEY + NOTIFY_FROM_EMAIL + NOTIFY_TO_EMAIL in private Environment.
+      # Gmail SMTP may be blocked by hosting outbound port restrictions.

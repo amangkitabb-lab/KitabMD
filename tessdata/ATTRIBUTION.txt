@@ -1,0 +1,3 @@
+Arabic model ara.traineddata shipped for convenience from earlier KitabMD OCR Windows toolkit.
+Upstream project: https://github.com/tesseract-ocr/tessdata_fast
+Tesseract OCR / traineddata licensed under Apache License 2.0; check upstream for notices and updates.
