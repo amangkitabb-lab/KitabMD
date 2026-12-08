@@ -1,0 +1,26 @@
+# Local credentials, data and transient files - NEVER commit
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+data/
+private/
+uploads/
+outputs/
+*.log
+*.db
+*.sqlite*
+*.zip
+*.exe
+*.spec
+build/
+dist/
+.DS_Store
+# Don't commit user PDFs. Only bundled test fixtures are allowed.
+*.pdf
+!demo/contoh_kitab_arab_digital.pdf
+!demo/contoh_kitab_arab_scan.pdf
